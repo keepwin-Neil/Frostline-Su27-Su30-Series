@@ -1,8 +1,8 @@
 # FROSTLINE · Yui Data Ghost / Lolita
 
-《战争雷霆》Su‑30SM2 的 4K 用户涂装。左翼的 Yui 穿着数据幽灵服装，右翼的原版 Lolita Yui 搭配冰蓝迷彩。两种配色在机身中线以错落的像素方块相接。
+《战争雷霆》Su‑30SM2、Su‑30MKK 和 Su‑30MK2 AMV 的 4K 用户涂装。左翼的 Yui 穿着数据幽灵服装，右翼的原版 Lolita Yui 搭配冰蓝迷彩。两种配色在机身中线以错落的像素方块相接。
 
-A 4K War Thunder user skin for the Su‑30SM2. Data Ghost Yui takes the left wing, Lolita Yui takes the right, and a hard-edged pixel seam divides the two palettes.
+A 4K War Thunder user skin for the Su‑30SM2, Su‑30MKK, and Su‑30MK2 AMV. Data Ghost Yui takes the left wing, Lolita Yui takes the right, and a hard-edged pixel seam divides the two palettes.
 
 ![Frostline flight montage based on three War Thunder screenshots](media/flight-cover.jpg)
 
@@ -12,20 +12,24 @@ The cover uses three player screenshots with AI-assisted HUD removal and retouch
 
 ## 下载 / Download
 
-从 [GitHub Releases](../../releases/latest) 下载 `Frostline_YUI_DataGhost_Lolita_SU30SM2.zip`。
-
-Download `Frostline_YUI_DataGhost_Lolita_SU30SM2.zip` from [GitHub Releases](../../releases/latest).
+| 机型 / Aircraft | 涂装 / Skin ZIP |
+| --- | --- |
+| Su-30SM2 | [Download](../../releases/download/v1.0.0/Frostline_YUI_DataGhost_Lolita_SU30SM2.zip) |
+| Su-30MKK | [Download](../../releases/download/v1.1.0/Frostline_YUI_DataGhost_Lolita_SU30MKK.zip) |
+| Su-30MK2 AMV (MK2V) | [Download](../../releases/download/v1.1.0/Frostline_YUI_DataGhost_Lolita_SU30MK2V.zip) |
 
 ## 安装 / Installation
 
-1. 把 ZIP 内的 `Frostline_YUI_DataGhost_Lolita_SU30SM2` 文件夹解压到游戏目录下的 `UserSkins`。
-   Extract the `Frostline_YUI_DataGhost_Lolita_SU30SM2` folder into the game's `UserSkins` directory.
-2. 在 Su‑30SM2 的自定义界面刷新用户涂装列表，选中该涂装。
-   Refresh the user skin list in the Su‑30SM2 customization menu and select the skin.
+1. 把对应 ZIP 内的涂装文件夹解压到游戏目录下的 `UserSkins`。
+   Extract the skin folder from the matching ZIP into the game's `UserSkins` directory.
+2. 在对应机型的自定义界面刷新用户涂装列表，再选中该涂装。
+   Refresh the user skin list in the corresponding aircraft's customization menu and select the skin.
 
 ## 涂装预览 / Skin preview
 
 ![Su‑30SM2 texture preview showing both wings and the pixel seam](media/skin-preview.jpg)
+
+![Side-by-side model renders of the Su-30MKK and Su-30MK2 AMV skins](media/mkk-mk2v-preview.jpg)
 
 ## 素材鸣谢 / Credits
 
